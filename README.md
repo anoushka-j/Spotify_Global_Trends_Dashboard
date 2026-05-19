@@ -1,5 +1,5 @@
 # Spotify_Global_Trends_Dashboard
-A dashboard that displays the results of analyzing Spotify global trends data. 
+I trained a model on 16 years of Spotify data to reverse-engineer what makes a hit song — here's what it found. 
 
 ## Key Questions 
 How have audio features (energy, valence, tempo) shifted globally over 16 years?

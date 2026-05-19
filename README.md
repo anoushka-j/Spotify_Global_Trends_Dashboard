@@ -16,4 +16,4 @@ How does song duration correlate with popularity in the streaming era?
 What qualities make a top-streamed song, in the oast and going forward?
 
 ### Initial Data 
-Two files were used from Kaggle's [Spotify Global Music Dataset (2009–2025)] (https://www.kaggle.com/datasets/wardabilal/spotify-global-music-dataset-20092025?resource=download)
+Two files were used from Kaggle's [Spotify Global Music Dataset (2009–2025)](https://www.kaggle.com/datasets/wardabilal/spotify-global-music-dataset-20092025?resource=download)
